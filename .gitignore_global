@@ -1,0 +1,79 @@
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.apdisk
+Icon?
+
+# Network/external volume leftovers
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+
+# ---------- Editors / IDEs ----------
+# VS Code (keeps shared settings, ignores local noise)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains
+.idea/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+Session.vim
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+
+# ---------- Logs and temp files ----------
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# ---------- Secrets (safety net) ----------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+
+# ---------- Language/tooling leftovers ----------
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.npm/
+.eslintcache
