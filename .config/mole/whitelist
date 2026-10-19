@@ -1,0 +1,30 @@
+# Mole Whitelist - Protected paths won't be deleted
+# Default protections: Playwright browsers, HuggingFace models, Maven repo, Ollama models, Surge Mac, R renv, Finder metadata
+# Add one pattern per line to keep items safe.
+
+~/.gradle/caches/*
+~/.gradle/daemon/*
+~/.m2/repository/*
+~/Library/Caches/org.R-project.R/R/renv/*
+~/Library/Caches/tealdeer/tldr-pages
+~/Library/Caches/ms-playwright*
+~/.ollama/models/*
+~/Library/Caches/com.nssurge.surge-mac/*
+~/Library/Application Support/com.nssurge.surge-mac/*
+~/Library/Application Support/Spotify/*
+~/Library/Caches/com.spotify.client/*
+~/Library/HTTPStorages/com.spotify.client/*
+~/Library/WebKit/com.spotify.client/*
+FINDER_METADATA
+~/go/pkg/mod/*
+/Users/rodrigobelloso/.cache/huggingface*
+/Users/rodrigobelloso/Library/Caches/pypoetry/virtualenvs*
+/Users/rodrigobelloso/Library/Caches/JetBrains*
+/Users/rodrigobelloso/Library/Caches/com.jetbrains.toolbox*
+/Users/rodrigobelloso/Library/Application Support/JetBrains*
+/Users/rodrigobelloso/Library/Caches/com.apple.finder
+/Users/rodrigobelloso/Library/Mobile Documents*
+/Users/rodrigobelloso/Library/Caches/com.apple.FontRegistry*
+/Users/rodrigobelloso/Library/Caches/com.apple.spotlight*
+/Users/rodrigobelloso/Library/Caches/com.apple.Spotlight*
+/Users/rodrigobelloso/Library/Caches/CloudKit*
