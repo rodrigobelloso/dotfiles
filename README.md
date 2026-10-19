@@ -6,5 +6,5 @@ They are not intended for public use. This repo is just to provide another backu
 These dotfiles are designed to be run on macOS exclusively. I cannot assure perfect or equal behavior on other UNIX-like environments. 
 
 ---
-[!WARNING]
+> [!WARNING]
 No PRs or issues will be merged/attended.
