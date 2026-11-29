@@ -12,12 +12,9 @@
 ~/Library/Caches/com.nssurge.surge-mac/*
 ~/Library/Application Support/com.nssurge.surge-mac/*
 ~/Library/Application Support/Spotify/*
-~/Library/Caches/com.spotify.client/*
-~/Library/HTTPStorages/com.spotify.client/*
 ~/Library/WebKit/com.spotify.client/*
 FINDER_METADATA
 ~/go/pkg/mod/*
-/Users/rodrigobelloso/.cache/huggingface*
 /Users/rodrigobelloso/Library/Caches/pypoetry/virtualenvs*
 /Users/rodrigobelloso/Library/Caches/JetBrains*
 /Users/rodrigobelloso/Library/Caches/com.jetbrains.toolbox*
